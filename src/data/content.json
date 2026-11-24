@@ -1,130 +1,435 @@
 {
   "movies": [
     {
-      "slug": "besharam",
-      "title": "Besharam",
-      "description": "Na sharm, na parda — ek aurat jo apni khwahishon ko chhupane se inkaar kar deti hai.",
-      "genre": "Drama",
-      "year": "2026",
-      "banner": "https://image-kaamaott.b-cdn.net/besharam-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/besharam-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/besharam-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/ecf6df0c-5ba8-4336-8111-36307813cd76/playlist.m3u8",
-      "featured": true
-    },
-    {
-      "slug": "cheat",
-      "title": "Cheat",
-      "description": "Ek chhota sa jhooth, ek bada dhokha — jab bharosa toota toh sab kuch bikhar gaya.",
-      "genre": "Thriller",
-      "year": "2025",
-      "banner": "https://image-kaamaott.b-cdn.net/cheat-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/cheat-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/cheat-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/b169f230-5a41-4c21-83fa-be12c752847c/playlist.m3u8",
-      "featured": true
-    },
-    {
-      "slug": "de-de-pyar-de",
-      "title": "De De Pyar De",
-      "description": "Pyaar maangne se nahi milta, par jab mila toh hadh se zyada mila.",
+      "slug": "vadu-evadu",
+      "title": "Vadu Evadu",
+      "description": "In a kingdom where power is inherited but respect is earned, Royal Vadu Evadu tells the gripping story of identity, legacy, and hidden truth.",
       "genre": "Romance",
-      "year": "2026",
-      "banner": "https://image-kaamaott.b-cdn.net/de_de_pyar_de-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/de_De_pyar_de-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/de_de_pyar_de-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/5e601946-c182-46bc-ba21-7d5ec6514da8/playlist.m3u8",
-      "featured": true
-    },
-    {
-      "slug": "farebi-yaar",
-      "title": "Farebi Yaar",
-      "description": "Jis dost pe sabse zyada bharosa tha, wahi nikla sabse bada farebi.",
-      "genre": "Thriller",
       "year": "2024",
-      "banner": "https://image-kaamaott.b-cdn.net/farebi_yaar-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/farebi_yaar-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/farebi_yaar-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/61ed354f-b3f5-499e-9d90-02bdf7234539/playlist.m3u8",
+      "banner": "https://img-rsms.b-cdn.net/VaaduEvaddu_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/VaaduEvaadu_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/vadu_evadu_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/cc9a422d-019d-4f4f-8923-a263da002fc7/playlist.m3u8"
+    },
+    {
+      "slug": "uturn",
+      "title": "Uturn",
+      "description": "In the glittering world of royalty, power is everything—and betrayal is always close behind.",
+      "genre": "Adventure",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/uturn_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Uturn_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/uturn_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/d71d01b1-80e5-4cfa-9940-2f28de1e4f17/playlist.m3u8"
+    },
+    {
+      "slug": "royal-mechanic",
+      "title": "Royal Mechanic",
+      "description": "In a kingdom where power is usually inherited, one man rises from an unexpected place—the workshop.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/RoyalMechanic_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/RoyalMachine_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/royal_mech_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/faf74d3c-4a1a-4fc7-89ba-f56a373f7263/playlist.m3u8"
+    },
+    {
+      "slug": "reddygar",
+      "title": "Reddygar",
+      "description": "In a land ruled by power, pride, and tradition, Reddygar tells the story of a man whose name commands both respect and fear.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/ReddyGar_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Reddygar_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/reddygar_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/f4f2e3e3-b25b-437f-9436-691b064f58de/playlist.m3u8"
+    },
+    {
+      "slug": "jagame-maya",
+      "title": "Jagame Maya",
+      "description": "In a world where nothing is as it seems, Jagame Maya unfolds as a gripping tale that blurs the line between reality and illusion.",
+      "genre": "Historical",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/JagameMaaya_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/JgameMaya_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/jagamemaya_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/c5f5b467-50ae-4f92-a99b-1d28ed3a1dc5/playlist.m3u8"
+    },
+    {
+      "slug": "jaala",
+      "title": "Jaala",
+      "description": "In a world where power is earned through fear and survival depends on loyalty, Jaala unfolds a gripping tale of entrapment, revenge, and hidden truth.",
+      "genre": "Fantasy",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/Jaala_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Jaala_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/jaala_thumbanil.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/ddd1aa6f-6a72-489f-8b18-303c305fe6f1/playlist.m3u8"
+    },
+    {
+      "slug": "insecure",
+      "title": "insecure",
+      "description": "Insecure is a gripping psychological drama that explores the fragile boundaries between confidence, fear, and identity.",
+      "genre": "Fantasy",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/Insecure_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Insecure_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/insecure_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/6296849a-f1bb-4ba9-bb63-9961226b1a4d/playlist.m3u8"
+    },
+    {
+      "slug": "alpha",
+      "title": "Alpha",
+      "description": "In a world where survival is the only law, strength is everything—and only one can lead.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/Alpha_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Alpha_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/alpha_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/f2703afd-62b8-4b05-b43c-b1899c194d16/playlist.m3u8",
       "featured": true
     },
     {
-      "slug": "gore-gore-gal",
-      "title": "Gore Gore Gal",
-      "description": "Gaon ki gori, sheher ki nazrein — ek khoobsurti jo sabka chain chheen le.",
+      "slug": "ghost-killers-vs-bloody-marry",
+      "title": "Ghost killers Vs Bloody marry",
+      "description": "When urban legends turn real, fear becomes the ultimate enemy.",
+      "genre": "Horror",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/GhostKiller_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/GhostKillers_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Ghost%20Killers%20vs.%20Bloody%20Mary_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/a917b307-f710-4734-8cf3-4ab3cc5b4a3d/playlist.m3u8"
+    },
+    {
+      "slug": "bunny-the-killer-thing",
+      "title": "Bunny the killer thing",
+      "description": "What starts as a carefree getaway in a remote cabin quickly spirals into a night of pure terror.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/Bunny_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Bunny_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Bunny%20The%20Killer%20Thing_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/dc9908a5-aa33-4f75-9281-7b8168f6da85/playlist.m3u8"
+    },
+    {
+      "slug": "barbarous-maxico",
+      "title": "Barbarous Maxico",
+      "description": "Deep within the harsh and unforgiving landscapes of Mexico, where lawlessness reigns and survival is earned through blood and fear, Barbarous Mexico unfolds a brutal tale of power, revenge, and resilience.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/Maxico_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/BarbaroMexico_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Barbarous%20Mexico_thumbanil.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/a7b4b1a8-1516-405a-9140-d5eab60c4129/playlist.m3u8"
+    },
+    {
+      "slug": "the-barge-people",
+      "title": "The Barge people",
+      "description": "What begins as a peaceful getaway on the quiet waterways quickly turns into a nightmare in The Barge People.",
+      "genre": "Horror",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/theBargePeople_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/TheBargePeople_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/The%20Barge%20%20People_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/c0c8e621-c156-4eb0-81a8-deb831b38178/playlist.m3u8"
+    },
+    {
+      "slug": "spicy-robbeery",
+      "title": "Spicy Robbeery",
+      "description": "When a high-stakes heist collides with sizzling personalities, Spicy Robbery delivers a thrilling ride packed with action, humor, and unexpected twists.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/SpicyRobbery_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/SpicyRobbery_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Spicyrobbery_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/78352343-b3ca-4a86-a42c-e6b95fcba943/playlist.m3u8"
+    },
+    {
+      "slug": "busaba-bold-and-beautiful",
+      "title": "Busaba Bold and beautiful",
+      "description": "In the vibrant heart of the city, where ambition meets desire, Busaba: Bold and Beautiful tells the story of a woman who refuses to be defined by society’s expectations.",
       "genre": "Romance",
-      "year": "2026",
-      "banner": "https://image-kaamaott.b-cdn.net/gore_gore_gal-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/gore_gore_gal-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/gore_gore_gal-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/69b0fc2f-9709-4706-b831-a5e2ab66839d/playlist.m3u8",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/Busaba_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Busaba_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Busba_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/6b5170c1-93df-4365-b9df-c17a291ba35e/playlist.m3u8"
+    },
+    {
+      "slug": "bangkok-hell",
+      "title": "Bangkok Hell",
+      "description": "Beneath the neon lights and crowded streets of Bangkok lies a world few dare to see—one ruled by crime, corruption, and survival at any cost.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/BangkokHell_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/BangkokHell_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Bangkokhell_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/3eed4bba-8d88-4bd5-a7e7-b8d4049a77e8/playlist.m3u8"
+    },
+    {
+      "slug": "sinister-squad",
+      "title": "Sinister Squad",
+      "description": "When the world is pushed to the edge of chaos by a powerful supernatural force, the only hope lies in an unlikely alliance.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/SinisterSquad_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/SinisterSquad_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/sinistersquad_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/0fbfdd64-93df-48d2-90c9-f22b11eed308/playlist.m3u8"
+    },
+    {
+      "slug": "draculas-curse",
+      "title": "Draculas Curse",
+      "description": "For centuries, the legend of Dracula has haunted the shadows—but some curses never die.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/Dracula'sCurse_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Dracula'sCurse_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/draculascurse_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/e1db4012-1cc6-4412-94c0-17117b701dea/playlist.m3u8"
+    },
+    {
+      "slug": "hanselvsgretal",
+      "title": "HanselVsGretal",
+      "description": "Once bound by blood, now divided by darkness—Hansel vs Gretel reimagines the classic tale with a chilling twist.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/HanselVSGretel_Banner.png",
+      "poster": "https://img-rsms.b-cdn.net/HanselVSGretel_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/HanselVsGretel_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/23a645c7-4be5-45a3-b181-211f25a50bed/playlist.m3u8"
+    },
+    {
+      "slug": "vamperficia",
+      "title": "Vamperficia",
+      "description": "In a world where darkness breathes and shadows whisper, an ancient evil awakens once more.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/Vamperifica_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Vamperifica_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/vempirificia_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/42e5465f-2651-4a5a-908d-b8048835e1f7/playlist.m3u8"
+    },
+    {
+      "slug": "held-for-ransom",
+      "title": "Held For Ransom",
+      "description": "What begins as an ordinary day turns into a nightmare when a high-profile business magnate is suddenly abducted by a ruthless group with a hidden agenda.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/HeldToRansom_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/HeldForRansom_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Heldforransom_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/f12f4c10-0a11-4388-96b6-c5850c0686c5/playlist.m3u8"
+    },
+    {
+      "slug": "bridge-to-nowhere",
+      "title": "Bridge to nowhere",
+      "description": "In a forgotten town on the edge of existence stands a mysterious, abandoned bridge—one that leads to nowhere… or so people believe.",
+      "genre": "Action",
+      "year": "2024",
+      "banner": "https://img-rsms.b-cdn.net/BridgeToNowhere_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/BridgeToNowhere_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Bridgetonowhere_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/a8d05e25-c110-4c31-b23e-519939f9e670/playlist.m3u8"
+    },
+    {
+      "slug": "alien-attack",
+      "title": "Alien attack",
+      "description": "When an unidentified spacecraft crashes into a remote region on Earth, what first seems like a mysterious accident quickly turns into a global nightmare.",
+      "genre": "Action",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/AlienAttack_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/AlienAttack_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Alianattack_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/d1e0770c-6105-4697-9b5b-7f8eae29d6c3/playlist.m3u8",
       "featured": true
     },
     {
-      "slug": "love-guru",
-      "title": "Love Guru",
-      "description": "Sabko pyaar ke nuskhe dene wala guru — jab khud fasa toh bhool gaya saare gyaan.",
+      "slug": "witchstar",
+      "title": "Witchstar",
+      "description": "Some stars shine with hope. Others awaken darkness.",
+      "genre": "Horror",
+      "year": "2023",
+      "banner": "https://img-rsms.b-cdn.net/Witchster_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/WitchSter_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/witchstar_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/569079cc-4d73-4682-a9df-6d4f3160cad3/playlist.m3u8"
+    },
+    {
+      "slug": "rh100",
+      "title": "RH100",
+      "description": "A hundred lives. One mission. Endless danger. When a high-risk operation pushes a fearless team to its limits, every second becomes a battle for survival.",
+      "genre": "Horror",
+      "year": "2025",
+      "banner": "https://img-rsms.b-cdn.net/RH100_Poster.png",
+      "poster": "https://img-rsms.b-cdn.net/RH100_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/rh100_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/a6f46402-c7a1-416a-b679-c23aae88b444/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "dheeram",
+      "title": "Dheeram",
+      "description": "Courage is not the absence of fear—it's the strength to face it.",
+      "genre": "Action",
+      "year": "2019",
+      "banner": "https://img-rsms.b-cdn.net/dheeram_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Dheeram_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/dheeram_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/e099e30d-498a-474d-bf10-7900af2d4921/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "unnatural",
+      "title": "Unnatural",
+      "description": "Nature has its limits. Some experiments do not. When a scientific breakthrough goes horribly wrong, a remote wilderness becomes the hunting ground for a terrifying and unstoppable threat.",
+      "genre": "Action",
+      "year": "2025",
+      "banner": "https://img-rsms.b-cdn.net/Unnatural_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Unnatural_Poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/unnatural_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/55106443-0d4f-4edd-b9fb-fd3b6189e192/playlist.m3u8",
+      "featured": true
+    },
+    {
+      "slug": "pshyco-shankara",
+      "title": "Pshyco Shankara",
+      "description": "Behind an ordinary face hides a mind driven by darkness. In a quiet town haunted by fear and uncertainty, a series of shocking crimes leaves the police searching for answers.",
+      "genre": "Crime & Thriller",
+      "year": "2020",
+      "banner": "https://img-rsms.b-cdn.net/PshycoShankar_Poter.png",
+      "poster": "https://img-rsms.b-cdn.net/PsychoShankara_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Pshycoshankar_thumbnail.jpg",
+      "videoUrl": "https://vz-48d59760-133.b-cdn.net/34ddc590-991c-4edb-8b42-9891e1ae71a8/playlist.m3u8"
+    }
+  ],
+  "series": [
+    {
+      "slug": "ye-saali-aasahiqui",
+      "title": "Ye saali aasahiqui",
+      "description": "Ye Saali Aashiqui is an intense romantic drama that explores the darker, unpredictable side of love—where passion, obsession, and betrayal collide.",
       "genre": "Comedy",
-      "year": "2022",
-      "banner": "https://image-kaamaott.b-cdn.net/love_guru-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/love_guru-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/love_guru-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/7c371728-f871-4adb-a004-0cdae89122c9/playlist.m3u8",
+      "year": "2026",
+      "banner": "https://img-rsms.b-cdn.net/ye%20sali%20aashqui%20-%20banner.png",
+      "poster": "https://img-rsms.b-cdn.net/ye%20sali%20aashqui%20-%20poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/ye%20sali%20aashiqi%20part%201%20-%20thumbnill.png",
+      "episodes": [
+        {
+          "title": "The First Spark",
+          "thumbnail": "https://img-rsms.b-cdn.net/ye%20sali%20aashiqi%20part%201%20-%20thumbnill.png",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/31169e14-89e3-4ccb-94b2-f9fb11da72a2/playlist.m3u8"
+        },
+        {
+          "title": "Falling Deeper",
+          "thumbnail": "https://img-rsms.b-cdn.net/ye%20sali%20aashiqi%20part%202%20-%20thumbnill.png",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/d3cdd932-c77d-4336-9d51-e4ae0d37d89d/playlist.m3u8"
+        },
+        {
+          "title": "Hidden Shadows",
+          "thumbnail": "https://img-rsms.b-cdn.net/ye%20sali%20aashiqi%20part%203%20-%20thumbnill.png",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/d14f541a-96d7-49a6-a22f-e45fb5c6e03f/playlist.m3u8"
+        },
+        {
+          "title": "Love or Obsession",
+          "thumbnail": "https://img-rsms.b-cdn.net/ye%20sali%20aashiqi%20part%204%20-%20thumbnill.png",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/accbcf52-7103-4237-87ac-1e1a7f778fa9/playlist.m3u8"
+        }
+      ],
       "featured": true
     },
     {
-      "slug": "pati-ya-woh",
-      "title": "Pati Ya Woh",
-      "description": "Ek taraf pati, doosri taraf woh — dil ki ladai mein jeet kiski hogi?",
-      "genre": "Drama",
+      "slug": "golmaal",
+      "title": "Golmaal",
+      "description": "Golmaal is a fun-filled comedy drama that thrives on chaos, confusion, and clever mischief.",
+      "genre": "Comedy",
       "year": "2026",
-      "banner": "https://image-kaamaott.b-cdn.net/pati_ya_woh-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/pati_ya_woh-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/pati_ya_woh-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/98c229ba-00c1-4ef3-8b35-207fd12b293b/playlist.m3u8",
+      "banner": "https://img-rsms.b-cdn.net/golmaal_banner.png",
+      "poster": "https://img-rsms.b-cdn.net/golmaal_poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/Golmaal_thumbnil.jpeg",
+      "episodes": [
+        {
+          "title": "The Lie Begins",
+          "thumbnail": "https://img-rsms.b-cdn.net/Golmaal_thumbnil.jpeg",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/e7b9234b-bf11-4a8a-b835-1fd6a1cac9ea/playlist.m3u8"
+        },
+        {
+          "title": "Double Trouble",
+          "thumbnail": "https://img-rsms.b-cdn.net/Golmaal%20part2%20-%20thumbnill.jpeg",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/34107be1-58ee-457c-9059-50337aed2096/playlist.m3u8"
+        },
+        {
+          "title": "Identity Mix-Up",
+          "thumbnail": "https://img-rsms.b-cdn.net/Golmaal%20part%203%20-%20thumbnill.jpeg",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/a33158aa-850f-47f9-82c7-e8ea2cf7a9f7/playlist.m3u8"
+        }
+      ],
       "featured": true
     },
     {
-      "slug": "pyar-ka-parinam",
-      "title": "Pyar Ka Parinam",
-      "description": "Har galti ka ek anjaam hota hai — aur is pyaar ka parinam sabko hila dega.",
-      "genre": "Drama",
+      "slug": "lighter-ak-aag",
+      "title": "Lighter ak aag",
+      "description": "Lighter Ek Aag is a gripping drama that explores how a single spark can ignite emotions, conflicts, and consequences far beyond control.",
+      "genre": "Comedy",
       "year": "2026",
-      "banner": "https://image-kaamaott.b-cdn.net/pyar_ka_parinam-banner.png",
-      "poster": "https://image-kaamaott.b-cdn.net/pyar_ka_parinam-poster.png",
-      "thumbnail": "https://image-kaamaott.b-cdn.net/pyar_ka_parinam-banner.png",
-      "videoUrl": "https://vz-afdd771c-98c.b-cdn.net/800f11cb-06c9-4c97-8cb3-d28af1ef9ad1/playlist.m3u8",
+      "banner": "https://img-rsms.b-cdn.net/Lighter%20ak%20aag%20-%20banner.png",
+      "poster": "https://img-rsms.b-cdn.net/Lighter%20ak%20aag%20-%20poster.png",
+      "thumbnail": "https://img-rsms.b-cdn.net/lighter%20ki%20aag%20thumbnill.png",
+      "episodes": [
+        {
+          "title": "The Spark",
+          "thumbnail": "https://img-rsms.b-cdn.net/lighter%20ki%20aag%20thumbnill.png",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/58cac207-4749-4b67-a7b1-0d4ebed07d62/playlist.m3u8"
+        },
+        {
+          "title": "Hidden Heat",
+          "thumbnail": "https://vz-48d59760-133.b-cdn.net/48719451-8a5a-49b7-92b2-8d076d867f0a/thumbnail_9bd6a94e.jpg",
+          "videoUrl": "https://vz-48d59760-133.b-cdn.net/48719451-8a5a-49b7-92b2-8d076d867f0a/playlist.m3u8"
+        }
+      ],
       "featured": true
     }
   ],
-  "series": [],
   "sections": [
     {
-      "title": "Trending Now",
-      "subtitle": "Sabse zyada dekhe ja rahe — abhi isi waqt",
+      "title": "Web Series",
+      "subtitle": "Saari web series, sabhi episodes ke saath",
       "slugs": [
-        "besharam",
-        "cheat",
-        "de-de-pyar-de",
-        "farebi-yaar",
-        "gore-gore-gal",
-        "love-guru",
-        "pati-ya-woh",
-        "pyar-ka-parinam"
+        "ye-saali-aasahiqui",
+        "golmaal",
+        "lighter-ak-aag"
       ]
     },
     {
-      "title": "Late Night Specials",
-      "subtitle": "Jab sab so jaayein, tab dekhne waali kahaniyan",
+      "title": "Movies",
+      "subtitle": "Saari movies, ek hi jagah",
       "slugs": [
-        "pyar-ka-parinam",
-        "pati-ya-woh",
-        "love-guru",
-        "gore-gore-gal",
-        "farebi-yaar",
-        "de-de-pyar-de",
-        "cheat",
-        "besharam"
+        "vadu-evadu",
+        "uturn",
+        "royal-mechanic",
+        "reddygar",
+        "jagame-maya",
+        "jaala",
+        "insecure",
+        "alpha",
+        "ghost-killers-vs-bloody-marry",
+        "bunny-the-killer-thing",
+        "barbarous-maxico",
+        "the-barge-people",
+        "spicy-robbeery",
+        "busaba-bold-and-beautiful",
+        "bangkok-hell",
+        "sinister-squad",
+        "draculas-curse",
+        "hanselvsgretal",
+        "vamperficia",
+        "held-for-ransom",
+        "bridge-to-nowhere",
+        "alien-attack",
+        "witchstar",
+        "rh100",
+        "dheeram",
+        "unnatural",
+        "pshyco-shankara"
       ]
     }
   ]

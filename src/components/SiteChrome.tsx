@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { INK, LINE, RED, YELLOW } from '@/lib/brand';
 
 // Text-only wordmark: chunky yellow KAAMA with a red drop shadow, then a red OTT tag with a play triangle
-export function Logo({ size = 28, adult = true, className = '' }: { size?: number; adult?: boolean; className?: string }) {
+export function Logo({ size = 28, className = '' }: { size?: number; className?: string }) {
   return (
     <span className={`inline-flex items-center select-none leading-none ${className}`} style={{ gap: size * 0.18 }}>
       <span
@@ -29,11 +29,6 @@ export function Logo({ size = 28, adult = true, className = '' }: { size?: numbe
         </svg>
         OTT
       </span>
-      {adult && (
-        <span className="text-[9px] font-extrabold px-1.5 py-px rounded-sm" style={{ color: INK, background: YELLOW }}>
-          18+
-        </span>
-      )}
     </span>
   );
 }
@@ -95,7 +90,7 @@ export function SiteFooter() {
         KAAMA
       </p>
       <div className="mt-6 flex flex-col-reverse md:flex-row md:items-center justify-between gap-4">
-        <p className="m-0 text-[12px] text-white/35">© 2026 Kaama OTT · kaama.online · For adults 18+ only</p>
+        <p className="m-0 text-[12px] text-white/35">© 2026 Kaama OTT · kaama.online</p>
         <nav className="flex gap-5 text-[13px]">
           {[
             ['Privacy', '/privacy'],

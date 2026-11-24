@@ -17,7 +17,7 @@ export function Hot({ children }: { children: ReactNode }) {
 }
 
 export function BrandLogo() {
-  return <Logo size={44} adult={false} className="ka-logo" />;
+  return <Logo size={44} className="ka-logo" />;
 }
 
 // One-liners for the two scrolling strips — short, premium, high-contrast
