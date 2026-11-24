@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import pool from '@/lib/db';
 import { generateUserToken } from '@/lib/userAuth';
 import { sendOtp } from '@/lib/meraOtp';
-import { isTestMobile, ensureTestSubscription } from '@/lib/testAccount';
+import { isTestMobile, fixedOtpFor, ensureTestSubscription } from '@/lib/testAccount';
 import { LP_COOKIE, parseLpCookie } from '@/lib/landingAb';
 
 export async function POST(req: NextRequest) {
@@ -73,6 +73,11 @@ export async function POST(req: NextRequest) {
     );
 
     if (subCheck.rows.length > 0) {
+      // Fixed-OTP number — nothing to send
+      if (fixedOtpFor(mobile)) {
+        return NextResponse.json({ success: true, isSubscribed: true });
+      }
+
       // Subscribed user — must prove number ownership via OTP (verify-otp logs them in)
       const recent = await pool.query(
         `SELECT id FROM otps

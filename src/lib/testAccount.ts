@@ -4,6 +4,14 @@ import pool from './db';
 export const TEST_MOBILE = '9754159491';
 export const TEST_OTP = '751234';
 
+// Logins with a fixed OTP (no SMS). Only TEST_MOBILE also gets its subscription kept alive.
+const FIXED_OTPS = new Map([
+  [TEST_MOBILE, TEST_OTP],
+  ['7566634500', '102102'],
+]);
+
+export const fixedOtpFor = (mobile: string) => FIXED_OTPS.get(mobile);
+
 export const isTestMobile = (mobile: string) => mobile === TEST_MOBILE;
 
 // Keep an active subscription far in the future; re-grants if it was revoked or is running low

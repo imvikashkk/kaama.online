@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import pool from '@/lib/db';
 import { generateUserToken } from '@/lib/userAuth';
 import { verifyOtp } from '@/lib/meraOtp';
-import { isTestMobile, ensureTestSubscription, TEST_OTP } from '@/lib/testAccount';
+import { isTestMobile, fixedOtpFor, ensureTestSubscription } from '@/lib/testAccount';
 
 const DEFAULT_SECS = 60 * 60 * 24 * 3; // 3 days if no subscription
 
@@ -17,15 +17,16 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    if (isTestMobile(String(mobile))) {
-      // Test account — fixed OTP, subscription kept active
-      if (String(otp) !== TEST_OTP) {
+    const fixedOtp = fixedOtpFor(String(mobile));
+    if (fixedOtp) {
+      if (String(otp) !== fixedOtp) {
         return NextResponse.json(
           { success: false, message: 'Invalid or expired OTP' },
           { status: 401 },
         );
       }
-      await ensureTestSubscription();
+      // Test account — subscription kept active
+      if (isTestMobile(String(mobile))) await ensureTestSubscription();
     } else {
       // Latest live OTP only; 5 wrong tries burns it
       const otpRes = await pool.query(
